@@ -1,0 +1,3 @@
+/home/formodx/Desktop/game/build/CMakeFiles/platformer.dir
+/home/formodx/Desktop/game/build/CMakeFiles/edit_cache.dir
+/home/formodx/Desktop/game/build/CMakeFiles/rebuild_cache.dir

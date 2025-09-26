@@ -1,0 +1,115 @@
+blue_bee
+    SetCollider({16, 8, 32, 48});
+    AddAnimation("idle", {"53"});
+    SetCollider({12, 12, 40, 40});
+    AddAnimation("idle", {"54"});
+
+
+worm
+    SetCollider({12, 36, 40, 28});
+    AddAnimation("idle", {"55"});
+    SetCollider({12, 40, 44, 24});
+    AddAnimation("idle", {"56"});
+
+
+yellow_bee
+    SetCollider({12, 12, 40, 44});
+    AddAnimation("idle", {"51"});
+    SetCollider({12, 20, 40, 32});
+    AddAnimation("idle", {"52"});
+
+
+
+
+
+
+
+cloud => 0
+bullet =>  ... F3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// class GameOverScene : public Scene{
+//     public:
+//         GameOverScene(const std::string &name) : Scene(name){}
+
+//         void Update() override {}
+//         void Draw() const override {}
+// };
+
+
+//     public:
+//         RUNNING(const std::string &name) : Scene(name){
+//             // std::unique_ptr<GameObject> bee = std::make_unique<Bee>();
+//             // bee->SetPosition({0, 0});
+//             // bee->SetLayer(1);
+//             // AddGameObject(std::move(bee));
+
+//             // std::unique_ptr<GameObject> blue_bee = std::make_unique<BlueBee>();
+//             // blue_bee->SetPosition({100, 100});
+//             // blue_bee->SetLayer(1);
+//             // AddGameObject(std::move(blue_bee));
+
+//             // std::unique_ptr<GameObject> worm = std::make_unique<Worm>();
+//             // worm->SetPosition({200, 200});
+//             // worm->SetLayer(1);
+//             // AddGameObject(std::move(worm));
+
+//             // std::unique_ptr<GameObject> player = std::make_unique<Player>();
+//             // player->SetPosition({0, 0});
+//             // AddGameObject(std::move(player));
+
+//                 // for(int i=0; i<12; ++i){
+//                 //     for(int j=0; j<20; ++j){
+//                 //         if(line[idx] == '|') idx++;
+
+//                 //         else if(line[idx] == 'Y'){
+//                 //         }
+//                 //         else if(line[idx] == 'B'){
+//                 //         }
+//                 //         else if(line[idx] == 'W'){
+//                 //         }
+
+//                 //         idx += 2;
+//                 //     }
+//                 // }
+//             }
+//             file.close();
+//         }
+
+
+// class FINISHED : public Scene{
+//     public:
+//         FINISHED(const std::string &name) : Scene(name){}
+
+//         void Update() override {
+//             if(IsKeyPressed(KEY_ENTER)){
+//                 SceneManager::GetInstance().SetActiveScene("started");
+//             }
+//         }
+
+//         void Draw() const override {
+//             {
+//                 int fontSize = 80;
+//                 int width = MeasureText("FINISHED", fontSize);
+//                 DrawText("FINISHED", GetScreenWidth()/2-width/2, GetScreenHeight()/2-fontSize/2, fontSize, RED);
+//             }
+
+//             {
+//                 int fontSize = 20;
+//                 int width = MeasureText("PRESS ENTER TO BACK TO THE MENU", fontSize);
+//                 DrawText("PRESS ENTER TO BACK TO THE MENU", GetScreenWidth()/2-width/2, GetScreenHeight()/2-fontSize/2+50, fontSize, LIGHTGRAY);
+//             }
+//         }
+// };
